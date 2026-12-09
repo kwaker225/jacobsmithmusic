@@ -61,6 +61,16 @@
   .venue-card .varrow{font-size:0.8rem; color:var(--grey);}
   @media(max-width:640px){.venue-grid{grid-template-columns:1fr;}}
 
+  .new-venue{padding:48px 0; border-bottom:1px solid var(--line); background:#0A0A0A;}
+  .new-venue-card{display:grid; grid-template-columns:200px 1fr; gap:36px; align-items:center; background:var(--bg-soft-2); border:1px solid var(--line); border-top:3px solid var(--red); padding:32px;}
+  .new-venue-card .nv-logo{width:200px; height:auto; display:block;}
+  .new-venue-card .nv-tag{display:inline-block; font-size:0.7rem; font-weight:800; letter-spacing:0.14em; text-transform:uppercase; color:#fff; background:var(--red); padding:5px 12px; transform:rotate(-2deg); margin-bottom:14px;}
+  .new-venue-card h2{font-size:clamp(1.8rem,4vw,2.6rem); line-height:1; margin-bottom:8px;}
+  .new-venue-card .nv-city{color:var(--grey); margin:0 0 6px;}
+  .new-venue-card .nv-first{color:var(--white); font-weight:700; margin:0 0 20px;}
+  .new-venue-card .nv-actions{display:flex; gap:12px; flex-wrap:wrap;}
+  @media(max-width:640px){.new-venue-card{grid-template-columns:1fr; text-align:center; padding:28px 20px;} .new-venue-card .nv-logo{width:160px; margin:0 auto;} .new-venue-card .nv-actions{justify-content:center;}}
+
   .map-cta{padding:56px 0; text-align:center; background:#0A0A0A;}
   .map-cta p{color:var(--grey); margin-bottom:20px;}
   .btn{font-family:'Arimo',sans-serif; font-size:0.82rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; padding:14px 28px; display:inline-flex; align-items:center; gap:8px; transition:background .2s ease, border-color .2s ease;}
@@ -162,17 +172,45 @@
 
 <div class="wrap">
   <div class="tally">
-    <div class="tally-item"><div class="num">18</div><div class="lab">Venues &amp; Counting</div></div>
+    <div class="tally-item"><div class="num">19</div><div class="lab">Venues &amp; Counting</div></div>
     <div class="tally-item"><div class="num">14</div><div class="lab">Towns Played</div></div>
     <div class="tally-item"><div class="num">1</div><div class="lab">Guitar</div></div>
   </div>
 </div>
 
 <div class="wrap">
+  <section class="new-venue" aria-labelledby="nv-title">
+    <div class="new-venue-card">
+      <picture>
+        <source srcset="images/venues/the-beach-tiki-bar-logo.webp" type="image/webp">
+        <img class="nv-logo" src="images/venues/the-beach-tiki-bar-logo.png" alt="The Tiki Bar logo" width="450" height="554" loading="lazy">
+      </picture>
+      <div>
+        <span class="nv-tag">New Venue</span>
+        <h2 id="nv-title">The Beach Tiki Bar &amp; Boil</h2>
+        <p class="nv-city">142 E Walled Lake Dr, Walled Lake, MI</p>
+        <p class="nv-first" id="nv-first">First show: Friday, Dec 11, 8:00 to 11:00 PM</p>
+        <div class="nv-actions">
+          <a class="btn btn-primary" href="calendar.html">See Show Dates</a>
+          <a class="btn btn-ghost" href="https://www.thebeachtikibar.com/" target="_blank" rel="noopener">Visit Venue →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+<script>
+  (function(){var el=document.getElementById('nv-first'); if(el && new Date() > new Date('2026-12-12T00:00:00-05:00')) el.style.display='none';})();
+</script>
+
+<div class="wrap">
 
   <div class="group">
-    <div class="group-head"><h2>Bars, Grills &amp; Restaurants</h2><span class="count">9 venues</span></div>
+    <div class="group-head"><h2>Bars, Grills &amp; Restaurants</h2><span class="count">10 venues</span></div>
     <div class="venue-grid">
+      <a class="venue-card" href="https://www.thebeachtikibar.com/" target="_blank" rel="noopener">
+        <div class="vname">The Beach Tiki Bar &amp; Boil</div><div class="vcity">Walled Lake, MI</div>
+        <div class="vmeta"><span class="vrating">New for 2026</span><span class="varrow">Visit →</span></div>
+      </a>
       <a class="venue-card" href="https://www.jezebelssaloon.com" target="_blank" rel="noopener">
         <div class="vname">Jezebels Saloon</div><div class="vcity">Brighton, MI</div>
         <div class="vmeta"><span class="vrating">4.5 ★</span><span class="varrow">Visit →</span></div>
