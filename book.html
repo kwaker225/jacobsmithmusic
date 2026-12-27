@@ -38,14 +38,15 @@
   @media(max-width:820px){nav.main-nav{display:none;}.menu-toggle{display:block;}}
   @media(max-width:480px){.logo{font-size:0.8rem;letter-spacing:0.1em;gap:8px;}.nav-cta{padding:8px 14px;font-size:0.66rem;letter-spacing:0.05em;}.nav-actions{gap:10px;}}
 
-  .page-hero{padding:160px 0 80px;border-bottom:1px solid var(--line);background:#0A0A0A;}
+  .page-hero{padding:120px 0 44px;border-bottom:1px solid var(--line);background:#0A0A0A;}
   .section-label{display:inline-flex;align-items:center;font-family:'Arimo',sans-serif;font-size:0.7rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#fff;background:var(--red);padding:6px 14px;transform:rotate(-2deg);margin-bottom:18px;box-shadow:3px 3px 0 rgba(0,0,0,0.4);}
   .page-hero h1{font-size:clamp(3rem,9vw,6.5rem);color:var(--white);line-height:0.9;margin-bottom:24px;}
-  .page-hero p.lead{font-size:1.2rem;color:var(--grey);max-width:580px;}
+  .page-hero p.lead{font-size:1.2rem;color:var(--grey);max-width:580px;margin:0;}
+  .page-hero .btn{width:auto;margin-top:26px;}
 
   /* ── WATCH HIM LIVE ── */
-  .live-section{padding:88px 0;background:#0A0A0A;}
-  .live-intro{color:var(--grey);max-width:600px;margin:0 0 36px;font-size:1rem;}
+  .live-section{padding:56px 0;background:#0A0A0A;}
+  .live-intro{color:var(--grey);max-width:600px;margin:0 0 24px;font-size:1rem;}
   .live-carousel{position:relative;}
   .live-grid{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px;}
   .live-grid::-webkit-scrollbar{display:none;}
@@ -74,152 +75,113 @@
   .live-clip figcaption{margin-top:12px;}
   .live-song{display:block;font-family:'Arimo',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white);}
   .live-note{display:block;font-size:0.8rem;color:var(--grey);}
-  .live-more{margin-top:32px;font-size:0.9rem;color:var(--grey);}
-  .live-more a{color:var(--red);border-bottom:1px solid var(--red);}
+  .live-intro a{color:var(--white);text-decoration:underline;text-underline-offset:3px;}
 
 
   /* ── PACKAGES ── */
-  .pkg-section{padding:0 0 96px;background:#0A0A0A;}
-  .pkg-intro{color:var(--grey);max-width:620px;margin:0 0 40px;font-size:1rem;}
-  .pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;}
-  @media(max-width:900px){.pkg-grid{grid-template-columns:1fr;}}
-  .pkg-card{position:relative;background:var(--bg-soft);border:1px solid var(--line);border-top:3px solid var(--red);padding:34px 30px;display:flex;flex-direction:column;}
-  .pkg-card.featured{background:#161011;border-color:rgba(196,32,60,0.5);}
-  .pkg-flag{position:absolute;top:-14px;right:20px;font-size:0.66rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;background:var(--white);color:#0A0A0A;padding:5px 12px;transform:rotate(2deg);}
-  .pkg-tier{font-size:0.72rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--red);margin:0 0 8px;}
-  .pkg-card h3{font-size:2rem;line-height:1;color:var(--white);margin-bottom:14px;}
-  .pkg-price{font-family:'Anton',sans-serif;font-size:1.9rem;letter-spacing:0.02em;text-transform:uppercase;line-height:1;color:var(--white);margin:0;}
-  .pkg-price small{font-family:'Arimo',sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--grey);margin-right:6px;vertical-align:middle;}
-  .pkg-length{font-size:0.85rem;color:var(--grey);margin:0 0 20px;}
-  .pkg-best{font-size:0.9rem;color:var(--white);margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line);}
-  .pkg-list{list-style:none;margin:0 0 28px;padding:0;display:flex;flex-direction:column;gap:10px;flex:1;}
-  .pkg-list li{position:relative;padding-left:22px;font-size:0.9rem;color:var(--grey);line-height:1.55;}
-  .pkg-list li::before{content:"";position:absolute;left:0;top:7px;width:10px;height:10px;background:var(--red);clip-path:polygon(0 50%,40% 100%,100% 0,40% 70%);}
-  .pkg-card .btn{margin-top:auto;}
+  .pkg-section{padding:0 0 64px;background:#0A0A0A;}
+  .pkg-intro{color:var(--grey);max-width:620px;margin:0 0 24px;font-size:1rem;}
+  .pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start;}
+  .pkg-card{background:var(--bg-soft);border:1px solid var(--line);border-top:3px solid var(--red);padding:24px;}
+  .pkg-card h3{font-size:1.7rem;line-height:1.1;color:var(--white);margin-bottom:8px;}
+  .pkg-card p{margin:0;font-size:0.95rem;line-height:1.55;}
+  .pkg-card .pkg-best{color:#A8A8A8;}
+  .pkg-card details{margin:12px 0 16px;}
+  .pkg-card summary{cursor:pointer;font-size:0.95rem;padding:8px 0;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px;}
+  .pkg-card summary:focus-visible{outline:2px solid var(--white);outline-offset:2px;}
+  .pkg-card ul{margin:6px 0 0;padding-left:18px;font-size:0.92rem;line-height:1.55;color:#C4C4C4;}
+  .pkg-card li{margin-bottom:6px;}
   .btn-ghost{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,0.3);cursor:pointer;}
   .btn-ghost:hover{border-color:var(--red);background:rgba(196,32,60,0.1);}
   .pkg-card .btn-primary{cursor:pointer;}
-  .pkg-custom{margin-top:20px;background:var(--bg-soft);border:1px solid var(--line);border-left:3px solid var(--red);padding:28px 30px;display:flex;gap:28px;align-items:center;justify-content:space-between;}
-  .pkg-custom h3{font-size:1.5rem;color:var(--white);margin-bottom:6px;}
-  .pkg-custom p{margin:0;color:var(--grey);font-size:0.92rem;max-width:560px;}
-  .pkg-custom-actions{display:flex;flex-direction:column;align-items:center;gap:10px;flex-shrink:0;min-width:220px;}
-  .pkg-custom-call{font-size:0.82rem;color:var(--grey);border-bottom:1px solid var(--line);}
-  .pkg-custom-call:hover{color:var(--white);}
-  @media(max-width:700px){.pkg-custom{flex-direction:column;align-items:stretch;}.pkg-custom-actions{min-width:0;}}
-  .addons{margin-top:28px;border:1px dashed rgba(255,255,255,0.22);padding:26px 30px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;}
-  @media(max-width:700px){.addons{grid-template-columns:1fr;gap:14px;}}
-  .addons h3{font-size:1.4rem;color:var(--white);}
-  .addons ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px;}
-  .addons li{font-size:0.82rem;font-weight:700;letter-spacing:0.04em;color:var(--white);border:1.5px solid var(--line);padding:8px 14px;}
-  .pkg-fine{margin-top:18px;font-size:0.8rem;color:var(--grey);}
-
-  /* ── CHECK YOUR DATE ── */
-  .avail-section{padding:0 0 88px;background:#0A0A0A;}
-  .avail-intro{color:var(--grey);max-width:580px;margin-bottom:28px;font-size:1rem;}
-  .avail-card{background:var(--bg-soft);border:1px solid var(--line);border-top:3px solid var(--red);padding:32px;}
-  .avail-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;}
-  .avail-nav h3{font-size:1.3rem;color:var(--white);}
-  .avail-nav-btn{width:38px;height:38px;border:1.5px solid var(--line);background:transparent;color:var(--white);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:border-color .2s,background .2s;}
-  .avail-nav-btn svg{width:16px;height:16px;}
-  .avail-nav-btn:hover{border-color:var(--red);background:rgba(196,32,60,0.12);}
-  .avail-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
-  .avail-weekday{background:var(--bg-soft);text-align:center;font-family:'Arimo',sans-serif;font-weight:700;font-size:0.64rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--grey);padding:8px 0;}
-  .avail-day{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-family:'Arimo',sans-serif;font-weight:700;font-size:0.82rem;color:var(--white);background:#0A0A0A;border:none;padding:0;width:100%;}
-  .avail-day.pad{visibility:hidden;}
-  .avail-day.past{opacity:0.3;}
-  .avail-day.available{cursor:pointer;transition:background .15s;}
-  .avail-day.available:hover{background:rgba(76,140,90,0.18);}
-  .avail-day.request{cursor:pointer;transition:background .15s;}
-  .avail-day.request:hover{background:rgba(201,138,46,0.18);}
-  .avail-day.booked{color:var(--grey);cursor:not-allowed;}
-  .avail-day .dot{width:5px;height:5px;border-radius:50%;}
-  .avail-day.available .dot{background:var(--green);}
-  .avail-day.request .dot{background:var(--amber);}
-  .avail-day.booked .dot{background:var(--red);}
-  .avail-legend{display:flex;gap:24px;margin-top:22px;flex-wrap:wrap;}
-  .avail-legend span{display:flex;align-items:center;gap:8px;font-size:0.82rem;color:var(--grey);}
-  .avail-legend .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;}
-  .avail-legend .dot.avail{background:var(--green);}
-  .avail-legend .dot.request{background:var(--amber);}
-  .avail-legend .dot.booked{background:var(--red);}
-  .avail-note{margin-top:20px;font-size:0.8rem;color:var(--grey);}
+  .pkg-notes{margin-top:22px;color:#A8A8A8;font-size:0.95rem;max-width:760px;}
+  .pkg-notes p{margin:0 0 6px;}
+  .pkg-notes strong{color:var(--white);}
+  .pkg-notes button{background:none;border:0;padding:0;font:inherit;color:var(--white);text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
+  @media(max-width:900px){.pkg-grid{grid-template-columns:1fr;gap:12px;}.pkg-card{padding:20px 18px;}}
 
   /* ── BOOKING REQUEST FORM ── */
-  .request-section{padding:0 0 88px;background:#0A0A0A;}
+  .request-section{padding:0 0 32px;background:#0A0A0A;scroll-margin-top:140px;}
   .request-intro{color:var(--grey);max-width:580px;margin-bottom:28px;}
-  .booking-form{background:var(--bg-soft);border:1px solid var(--line);border-top:3px solid var(--red);padding:40px;max-width:720px;}
+  .booking-form{background:var(--bg-soft);border:1px solid var(--line);border-top:3px solid var(--red);padding:40px;color-scheme:dark;}
+  .booking-form [hidden]{display:none;}
   .booking-form .hp-field{position:absolute;left:-9999px;}
-  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
-  @media(max-width:560px){.form-row{grid-template-columns:1fr;}}
-  .booking-form label{display:block;font-family:'Arimo',sans-serif;font-weight:700;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--white);margin-bottom:20px;}
-  .booking-form input[type="text"],.booking-form input[type="email"],.booking-form input[type="tel"],.booking-form input[type="date"],.booking-form input[type="time"],.booking-form select,.booking-form textarea{
-    display:block;width:100%;margin-top:8px;padding:12px 14px;
-    font-family:'Arimo',sans-serif;font-size:0.95rem;font-weight:400;text-transform:none;letter-spacing:normal;color:var(--white);
-    background:#0A0A0A;border:1.5px solid var(--line);
-  }
-  .booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{outline:1.5px solid var(--red);outline-offset:1px;}
+  .bf-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 56px;}
+  .bf-group{border:0;margin:0;padding:0;min-width:0;}
+  .bf-group legend{font-family:'Anton',sans-serif;font-size:1.5rem;line-height:1.2;letter-spacing:0.02em;text-transform:uppercase;padding:0;margin-bottom:22px;}
+  .bf-field{margin-bottom:22px;min-width:0;}
+  .bf-field>label,.bf-label{display:block;font-weight:700;font-size:0.95rem;line-height:1.4;margin-bottom:8px;}
+  .bf-opt{font-weight:400;color:#A8A8A8;}
+  .bf-hint{display:block;font-size:0.88rem;color:#A8A8A8;margin-top:6px;}
+  /* 16px text stops iPhones from zooming in when a field is tapped */
+  .booking-form .bf-field>input,.booking-form select,.booking-form textarea{display:block;width:100%;min-width:0;min-height:50px;margin:0;padding:12px 14px;font:400 1rem/1.5 'Arimo',sans-serif;color:var(--white);background-color:#0A0A0A;border:1px solid #6B6B6B;border-radius:0;-webkit-appearance:none;appearance:none;}
+  .bf-date{position:relative;}
+  .bf-date+.bf-date{margin-top:10px;}
+  .bf-date>input{display:block;width:100%;min-height:50px;padding:12px 14px;font:400 1rem/1.5 'Arimo',sans-serif;color:var(--white);background:#0A0A0A;border:1px solid #6B6B6B;border-radius:0;}
+  .bf-date-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:50px;padding:12px 14px;font:400 1rem/1.5 'Arimo',sans-serif;text-align:left;color:var(--white);background:#0A0A0A;border:1px solid #6B6B6B;cursor:pointer;}
+  .bf-date-btn svg{width:20px;height:20px;flex-shrink:0;}
+  .bf-date-btn.empty span{color:#A8A8A8;}
+  .cal{position:absolute;top:calc(100% + 6px);left:0;z-index:20;width:360px;max-width:100%;background:#1A1A1A;border:1px solid #6B6B6B;box-shadow:0 18px 50px rgba(0,0,0,0.7);padding:14px;scroll-margin:140px 0 20px;}
+  .cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
+  .cal-head strong{font-family:'Anton',sans-serif;font-weight:400;font-size:1.2rem;letter-spacing:0.02em;}
+  .cal button{font-family:'Arimo',sans-serif;color:var(--white);background:none;border:0;cursor:pointer;}
+  .cal-nav{width:44px;height:44px;display:flex;align-items:center;justify-content:center;}
+  .cal-nav:hover:not([disabled]),.cal-day:hover:not([aria-disabled="true"]){background:rgba(255,255,255,0.12);}
+  .cal-nav[disabled]{opacity:0.3;cursor:default;}
+  .cal-nav svg{width:18px;height:18px;}
+  .cal table{width:100%;border-collapse:collapse;table-layout:fixed;}
+  .cal th{font-size:0.8rem;font-weight:400;color:#A8A8A8;padding:4px 0;}
+  .cal td{padding:0;}
+  .cal .cal-day{position:relative;display:block;width:100%;height:44px;padding:0 0 6px;font-size:1rem;}
+  .cal-day::after{content:"";position:absolute;left:50%;bottom:6px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#6CC07E;}
+  .cal-day.request::after{background:none;border:1.5px solid #E5AE55;}
+  .cal .cal-day.booked{color:#A8A8A8;text-decoration:line-through;cursor:not-allowed;}
+  .cal .cal-day.past{color:#6B6B6B;cursor:default;}
+  .cal-day.booked::after,.cal-day.past::after{display:none;}
+  .cal .cal-day[aria-pressed="true"]{background:var(--red);}
+  .cal-day[aria-pressed="true"]::after{background:#fff;border-color:#fff;}
+  .cal-key{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 0;font-size:0.85rem;color:#C4C4C4;}
+  .cal-key i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#6CC07E;}
+  .cal-key .request i{background:none;border:1.5px solid #E5AE55;}
+  .cal-key s{color:#A8A8A8;margin-right:6px;}
+  .cal-foot{display:flex;justify-content:space-between;margin-top:6px;}
+  .cal-foot button{min-height:44px;padding:0;font-size:0.95rem;text-decoration:underline;text-underline-offset:4px;}
+  .booking-form select{padding-right:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23F5F5F5' stroke-width='2'%3E%3Cpath d='M3 6l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:14px;}
+  .booking-form input::-webkit-date-and-time-value{text-align:left;}
   .booking-form textarea{resize:vertical;}
-  .radio-group,.checkbox-group{display:flex;flex-direction:column;gap:10px;margin-top:8px;}
-  .booking-form label.radio-option,.booking-form label.checkbox-option{display:flex;align-items:flex-start;gap:10px;font-family:'Arimo',sans-serif;font-weight:400;text-transform:none;letter-spacing:normal;font-size:0.92rem;color:var(--grey);cursor:pointer;margin-bottom:0;}
-  .radio-option input,.checkbox-option input{margin-top:3px;accent-color:var(--red);flex-shrink:0;}
-  .date-slot{display:flex;gap:10px;align-items:center;margin-top:8px;}
-  .date-slot input{flex:1;}
-  .date-slot-extra{display:none;}
-  .add-date-btn{background:none;border:none;color:var(--red);font-family:'Arimo',sans-serif;font-weight:700;font-size:0.82rem;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;padding:8px 0 0;text-align:left;}
-  .add-date-btn:hover{color:var(--white);}
-  .vibe-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;}
-  @media(max-width:560px){.vibe-grid{grid-template-columns:1fr;}}
-  .vibe-option{border:1.5px solid var(--line);padding:14px 16px;display:flex;gap:10px;align-items:flex-start;cursor:pointer;transition:border-color .2s;}
-  .vibe-option:hover{border-color:var(--red);}
-  .vibe-option input{margin-top:3px;accent-color:var(--red);flex-shrink:0;}
-  .vibe-option .vibe-name{font-family:'Arimo',sans-serif;font-weight:700;font-size:0.85rem;color:var(--white);text-transform:none;letter-spacing:normal;display:block;}
-  .vibe-option .vibe-desc{font-family:'Arimo',sans-serif;font-weight:400;font-size:0.78rem;color:var(--grey);text-transform:none;letter-spacing:normal;display:block;margin-top:2px;}
-  .booking-form button[type="submit"]{width:auto;padding:14px 32px;margin-top:8px;}
-  .form-note{margin-top:18px;font-size:0.82rem;color:var(--grey);}
-  .form-disclaimer{font-size:0.8rem;color:var(--grey);margin-top:28px;padding-top:20px;border-top:1px solid var(--line);}
-  .form-success{background:var(--bg-soft);border:1px solid var(--line);border-top:3px solid var(--red);padding:40px;max-width:720px;text-align:center;}
-  .form-success h3{font-size:1.6rem;margin-bottom:10px;}
-  .form-success p{color:var(--grey);margin:0;}
+  .booking-form :is(input,select,textarea,button,summary):focus-visible{outline:2px solid var(--white);outline-offset:2px;}
+  .booking-form .bf-field>[aria-invalid="true"]{border-color:#FF7A8C;}
+  .bf-error{display:block;color:#FF9AA8;font-size:0.9rem;margin-top:6px;}
+  .bf-pair{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;}
+  .bf-pair .bf-field{display:flex;flex-direction:column;justify-content:flex-end;}
+  .bf-link{background:none;border:0;padding:10px 0;margin-bottom:-10px;font:400 0.95rem/1.5 'Arimo',sans-serif;color:var(--white);text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px;cursor:pointer;}
+  .bf-choices{display:flex;flex-wrap:wrap;gap:10px;}
+  .bf-choices label{position:relative;cursor:pointer;}
+  .bf-choices input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;}
+  .bf-choices span{display:block;padding:10px 16px;border:1px solid #6B6B6B;font-size:0.95rem;line-height:1.5;}
+  .bf-choices input:checked+span{background:var(--red);border-color:var(--red);}
+  .bf-choices input:focus-visible+span{outline:2px solid var(--white);outline-offset:2px;}
+  .bf-more{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:6px 0 28px;}
+  .bf-more summary{list-style:none;display:flex;align-items:center;gap:6px;padding:16px 0;font-weight:700;font-size:0.95rem;cursor:pointer;}
+  .bf-more summary::-webkit-details-marker{display:none;}
+  .bf-more summary::after{content:"+";margin-left:auto;font-family:'Anton',sans-serif;font-weight:400;font-size:1.4rem;line-height:1;color:var(--white);}
+  .bf-more[open] summary::after{content:"\2212";}
+  .bf-more .bf-cols{padding-top:10px;}
+  .bf-foot{display:flex;align-items:center;gap:24px;}
+  .bf-foot .btn{width:auto;flex-shrink:0;min-height:54px;padding:14px 32px;font-size:1rem;letter-spacing:0.02em;text-transform:none;cursor:pointer;}
+  .bf-foot .btn[disabled]{opacity:0.7;cursor:default;}
+  .bf-foot p{margin:0;font-size:0.92rem;line-height:1.5;color:#A8A8A8;}
+  .bf-send-error{margin:20px 0 0;padding:14px 16px;border:1px solid #FF7A8C;color:var(--white);font-size:0.95rem;}
+  .bf-send-error a,.form-success a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap;}
+  .form-success{background:var(--bg-soft);border:1px solid var(--line);border-top:3px solid var(--red);padding:40px;scroll-margin-top:140px;}
+  .form-success:focus{outline:none;}
+  .form-success h3{font-size:2rem;line-height:1.1;margin-bottom:12px;}
+  .form-success p{margin:0;max-width:560px;}
+  @media(max-width:820px){.bf-cols{grid-template-columns:minmax(0,1fr);}.bf-group+.bf-group{margin-top:14px;}}
+  @media(max-width:560px){.booking-form,.form-success{padding:28px 18px;}.bf-pair .bf-opt{display:block;}.bf-foot{flex-direction:column;align-items:stretch;gap:14px;}.bf-foot .btn{width:100%;}}
 
-  .book-section{padding:0 0 88px;background:#0A0A0A;}
+  .book-section{padding:0 0 64px;background:#0A0A0A;}
 
-  /* ── GIGSALAD SECTION ── */
-  .gs-strip{display:flex;align-items:center;gap:22px;border:1px solid var(--line);background:#111111;padding:24px 28px;}
-  .gs-strip-text{flex:1;}
-  .gs-strip-text h3{font-size:1.3rem;color:var(--white);margin-bottom:4px;}
-  .gs-strip-text p{margin:0;font-size:0.9rem;color:var(--grey);}
-  .gs-strip .gs-strip-btn{width:auto;flex-shrink:0;}
-  @media(max-width:700px){.gs-strip{flex-direction:column;align-items:flex-start;}.gs-strip .gs-strip-btn{width:100%;}}
-  .gs-section{padding:0 0 96px;background:#0A0A0A;}
-  .gs-card{
-    border:1px solid var(--line); border-top:3px solid var(--red);
-    background:#111111; padding:40px;
-  }
-  .gs-head{display:flex; align-items:center; gap:20px; margin-bottom:28px; padding-bottom:24px; border-bottom:1px solid var(--line);}
-  .gs-logo{
-    width:56px; height:56px; border-radius:50%;
-    background:var(--red); display:flex; align-items:center; justify-content:center;
-    font-family:'Anton',sans-serif; font-size:1.1rem; color:#fff; flex-shrink:0;
-  }
-  .gs-head-text h3{font-family:'Anton',sans-serif; font-size:1.4rem; text-transform:uppercase; color:var(--white); margin-bottom:4px;}
-  .gs-head-text p{font-size:0.85rem; color:var(--grey); margin:0;}
-  .gs-stats{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); margin-bottom:28px;}
-  .gs-stat{background:#0A0A0A; padding:18px 20px;}
-  .gs-stat .gs-stat-val{font-family:'Anton',sans-serif; font-size:1.3rem; color:var(--red);}
-  .gs-stat .gs-stat-lab{font-family:'Arimo',sans-serif; font-size:0.7rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--grey); margin-top:3px;}
-  .gs-bio{color:var(--grey); font-size:0.95rem; line-height:1.8; margin-bottom:28px;}
-  .gs-tags{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:32px;}
-  .gs-tag{font-family:'Arimo',sans-serif; font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; border:1.5px solid var(--line); padding:6px 14px; color:var(--grey);}
-  .gs-videos{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:32px;}
-  .gs-video-wrap{position:relative; aspect-ratio:16/9; background:#000; overflow:hidden;}
-  .gs-video-wrap iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
-  .gs-video-label{font-size:0.78rem; color:var(--grey); margin-top:6px; font-style:italic;}
-  .gs-cta{display:flex; gap:12px; flex-wrap:wrap; align-items:center;}
-  @media(max-width:600px){
-    .gs-stats{grid-template-columns:1fr 1fr;}
-    .gs-videos{grid-template-columns:1fr;}
-    .gs-head{flex-direction:column; align-items:flex-start;}
-  }
   .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
   @media(max-width:760px){.book-grid{grid-template-columns:1fr;}}
 
@@ -230,23 +192,14 @@
   .what-item h3{font-family:'Arimo',sans-serif;font-weight:700;font-size:0.95rem;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:4px;}
   .what-item p{font-size:0.9rem;color:var(--grey);margin:0;}
 
-  /* ── HOW IT WORKS ── */
-  .steps-section{padding:0 0 96px;background:#0A0A0A;}
-  .steps-list{margin-top:36px;}
-  .step{display:flex;gap:22px;align-items:flex-start;padding:28px 0;border-top:1px solid var(--line);}
-  .step:last-child{border-bottom:1px solid var(--line);}
-  .step-num{width:40px;height:40px;border-radius:50%;background:var(--red);color:var(--white);display:flex;align-items:center;justify-content:center;font-family:'Anton',sans-serif;font-weight:400;font-size:1.1rem;flex-shrink:0;}
-  .step h3{font-family:'Arimo',sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:0.04em;text-transform:uppercase;margin-bottom:6px;}
-  .step p{color:var(--grey);font-size:0.95rem;line-height:1.7;max-width:520px;margin:0;}
-
   .contact-card{background:var(--bg-soft);border:1px solid var(--line);border-top:3px solid var(--red);padding:40px;}
   .contact-strip{display:grid;grid-template-columns:1fr;gap:24px;}
   .contact-strip h2{margin-bottom:6px;}
   .contact-strip .sub{margin-bottom:0;}
-  .contact-strip-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+  .contact-strip-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
   .contact-strip-links .cta-link{margin-bottom:0;}
   .contact-strip .cl-val{font-size:0.95rem;overflow-wrap:anywhere;}
-  @media(max-width:900px){.contact-strip-links{grid-template-columns:1fr;}}
+  @media(max-width:700px){.contact-strip-links{grid-template-columns:1fr;}}
   @media(max-width:480px){.contact-strip.contact-card{padding:26px 18px;}.contact-strip .cta-link{padding:16px 14px;gap:12px;}.contact-strip .cl-val{font-size:0.9rem;}}
   .contact-card h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:8px;}
   .contact-card .sub{color:var(--grey);font-size:0.92rem;margin-bottom:32px;}
@@ -268,12 +221,12 @@
   .btn-primary:hover{background:var(--red-deep);}
 
   /* ── FAQ ── */
-  .faq-section{padding:88px 0;background:var(--bg-soft);border-top:1px solid var(--line);}
+  .faq-section{padding:56px 0;background:var(--bg-soft);border-top:1px solid var(--line);}
   .faq-list{max-width:760px;margin-top:12px;}
   .faq-item{border-bottom:1px solid var(--line);}
   .faq-item:first-child{border-top:1px solid var(--line);}
   .faq-item summary{
-    list-style:none; cursor:pointer; padding:22px 0;
+    list-style:none; cursor:pointer; padding:16px 0;
     display:flex; align-items:center; justify-content:space-between; gap:16px;
     font-family:'Arimo',sans-serif; font-weight:700; font-size:1rem; color:var(--white);
   }
@@ -398,7 +351,8 @@
     <div class="wrap">
       <p class="section-label">Booking</p>
       <h1>Book a<br>Show</h1>
-      <p class="lead">Jacob plays breweries, taprooms, restaurants, golf courses, and private events across mid-Michigan. Watch a few clips, pick the package that fits, and check your date.</p>
+      <p class="lead">Jacob plays breweries, taprooms, restaurants, golf courses, and private events across mid-Michigan. Watch a few clips, pick a package, and send him your date.</p>
+      <a class="btn btn-primary" href="#request">Go to the booking form</a>
     </div>
   </section>
 
@@ -407,7 +361,7 @@
     <div class="wrap">
       <p class="section-label">See Him Live</p>
       <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);color:var(--white);margin-bottom:16px;">Hear It Before You Book It</h2>
-      <p class="live-intro">Real clips from real gigs, pulled straight from his YouTube channel. One guitar, one voice, and a room that sings along. Tap any clip to play it right here.</p>
+      <p class="live-intro">Real clips from real gigs. Tap one to play it here, or see more on his <a href="https://www.youtube.com/@JacobSmithMusicLive" target="_blank" rel="noopener">YouTube channel</a>.</p>
 
       <div class="live-carousel">
         <button type="button" class="live-arrow prev" id="livePrev" aria-label="Previous clips" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg></button>
@@ -452,7 +406,6 @@
       </div>
       </div>
       <p class="live-count" id="liveCount"><span class="hint-touch">Swipe to see more.</span><span class="hint-mouse">Use the arrows to see more.</span></p>
-      <p class="live-more">Want more? There's plenty on his <a href="https://www.youtube.com/@JacobSmithMusicLive" target="_blank" rel="noopener">YouTube channel</a>.</p>
     </div>
   </section>
 
@@ -461,100 +414,60 @@
     <div class="wrap">
       <p class="section-label">Packages</p>
       <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);color:var(--white);margin-bottom:16px;">Pick Your Show</h2>
-      <p class="pkg-intro">Every package includes Jacob's own professional sound, so there's nothing for you to rent or set up. For bigger events, he partners with Uptown Light &amp; Sound to add custom stage lighting. Pick a starting point and he'll tailor it to your event.</p>
+      <p class="pkg-intro">Jacob brings his own professional sound, so there's nothing to rent or set up. Pick a starting point and he'll tailor it to your event.</p>
 
       <div class="pkg-grid">
         <article class="pkg-card">
-          <p class="pkg-tier">01</p>
           <h3>Taproom Set</h3>
-          <p class="pkg-length">3 hours of live music</p>
+          <p>3 hours of live music</p>
           <p class="pkg-best">Best for breweries, restaurants, and patios.</p>
-          <ul class="pkg-list">
-            <li>Acoustic covers and originals</li>
-            <li>Pro sound included</li>
-            <li>Reads the room, from dinner music to sing-alongs</li>
-            <li>Song requests welcome during the set</li>
-          </ul>
+          <details>
+            <summary>What's included</summary>
+            <ul>
+              <li>Acoustic covers and originals</li>
+              <li>Pro sound included</li>
+              <li>Reads the room, from dinner music to sing-alongs</li>
+              <li>Song requests welcome during the set</li>
+            </ul>
+          </details>
           <button type="button" class="btn btn-ghost" data-package="Taproom Set">Choose Taproom Set</button>
         </article>
-
-        <article class="pkg-card featured">
-          <span class="pkg-flag">Recommended</span>
-          <p class="pkg-tier">02</p>
+        <article class="pkg-card">
           <h3>Full Evening</h3>
-          <p class="pkg-length">4 hours or more, with breaks</p>
+          <p>4 hours or more, with breaks</p>
           <p class="pkg-best">Best for golf outings, bars, and bigger venues.</p>
-          <ul class="pkg-list">
-            <li>Everything in the Taproom Set</li>
-            <li>Custom request list sent ahead of the show</li>
-            <li>Longer sets that carry the whole night</li>
-            <li>Break music between sets</li>
-          </ul>
+          <details>
+            <summary>What's included</summary>
+            <ul>
+              <li>Everything in the Taproom Set</li>
+              <li>Custom request list sent ahead of the show</li>
+              <li>Longer sets that carry the whole night</li>
+              <li>Break music between sets</li>
+            </ul>
+          </details>
           <button type="button" class="btn btn-primary" data-package="Full Evening">Choose Full Evening</button>
         </article>
-
         <article class="pkg-card">
-          <p class="pkg-tier">03</p>
           <h3>Private Event</h3>
-          <p class="pkg-length">Built around your event</p>
+          <p>Built around your event</p>
           <p class="pkg-best">Best for weddings, parties, and corporate events.</p>
-          <ul class="pkg-list">
-            <li>Ceremony or cocktail-hour music</li>
-            <li>Custom stage lighting through Uptown Light &amp; Sound</li>
-            <li>A special first-dance or custom song</li>
-            <li>MC-style announcements</li>
-            <li>Planning call before the big day</li>
-          </ul>
+          <details>
+            <summary>What's included</summary>
+            <ul>
+              <li>Ceremony or cocktail-hour music</li>
+              <li>Custom stage lighting through Uptown Light &amp; Sound</li>
+              <li>A special first-dance or custom song</li>
+              <li>MC-style announcements</li>
+              <li>Planning call before the big day</li>
+            </ul>
+          </details>
           <button type="button" class="btn btn-ghost" data-package="Private Event">Choose Private Event</button>
         </article>
       </div>
-
-      <div class="pkg-custom">
-        <div>
-          <h3>Something Else in Mind?</h3>
-          <p>A shorter set, a recurring weekly slot, a fundraiser, or an idea that doesn't fit a box. Tell Jacob what you're picturing and he'll put together a quote.</p>
-        </div>
-        <div class="pkg-custom-actions">
-          <button type="button" class="btn btn-ghost" data-package="Something else (talk to Jacob)">Talk to Jacob</button>
-          <a class="pkg-custom-call" href="tel:+18104230319">or call/text (810) 423-0319</a>
-        </div>
-      </div>
-
-      <div class="addons">
-        <h3>Add-Ons</h3>
-        <ul>
-          <li>Extra hour of music</li>
-          <li>Learn a new song for your event</li>
-          <li>Travel beyond 90 miles</li>
-        </ul>
-      </div>
-      <p class="pkg-fine">Every show is quoted for your date, location, and set length. Send a request and Jacob will reply with pricing.</p>
-    </div>
-  </section>
-
-  <!-- CHECK YOUR DATE -->
-  <section class="avail-section">
-    <div class="wrap">
-      <p class="section-label">Check Your Date</p>
-      <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);color:var(--white);margin-bottom:16px;">See If Jacob's Free</h2>
-      <p class="avail-intro">Browse the calendar below. Dates with a show already on the books are marked, and Jacob's regular availability is Friday through Sunday; weeknight dates (Monday-Thursday) are open by request. Tap a date to drop it into the request form.</p>
-      <div class="avail-card">
-        <div class="avail-nav">
-          <button class="avail-nav-btn" id="avail-prev" type="button" aria-label="Previous month">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
-          </button>
-          <h3 id="avail-month-label"></h3>
-          <button class="avail-nav-btn" id="avail-next" type="button" aria-label="Next month">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
-        </div>
-        <div class="avail-grid" id="avail-grid"></div>
-        <div class="avail-legend">
-          <span><i class="dot avail"></i> Weekend (open)</span>
-          <span><i class="dot request"></i> Weeknight (by request)</span>
-          <span><i class="dot booked"></i> Already booked</span>
-        </div>
-        <p class="avail-note">This reflects Jacob's booked shows, pulled from the same calendar as the <a href="calendar.html" style="color:var(--red);border-bottom:1px solid var(--red);">shows page</a> - it's a good starting point, not a guarantee. He'll confirm when he replies. Weeknight dates aren't off the table, just reach out directly and he'll let you know if it can work.</p>
+      <div class="pkg-notes">
+        <p><strong>Add-ons:</strong> an extra hour of music, a new song learned for your event, or travel beyond 90 miles.</p>
+        <p><strong>Something else in mind?</strong> A shorter set, a weekly slot, or a fundraiser all work. <button type="button" data-package="Something else (talk to Jacob)">Tell Jacob about it</button>.</p>
+        <p>Every show is quoted for your date, location, and set length. Jacob will reply with pricing.</p>
       </div>
     </div>
   </section>
@@ -564,142 +477,145 @@
     <div class="wrap">
       <p class="section-label">Tell Jacob About It</p>
       <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);color:var(--white);margin-bottom:16px;">Send a Booking Request</h2>
-      <p class="request-intro">A few quick details are enough to start. Jacob personally reviews every request and replies within 24 hours.</p>
+      <p class="request-intro">Share the basics and Jacob will personally reply within 24 hours.</p>
 
       <form name="booking-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="bookingForm" class="booking-form">
         <input type="hidden" name="form-name" value="booking-request">
-        <p class="hp-field"><label>Leave this field blank: <input name="bot-field"></label></p>
+        <p class="hp-field" aria-hidden="true"><label>Leave this field blank: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 
-        <label>What kind of event is it?*
-          <select name="event_type" required>
-            <option value="">Choose an event type</option>
-            <option>Brewery / Taproom</option>
-            <option>Restaurant / Bar</option>
-            <option>Golf Course / Country Club</option>
-            <option>Private Party</option>
-            <option>Corporate Event</option>
-            <option>Other</option>
-          </select>
-        </label>
+        <div class="bf-cols">
+          <fieldset class="bf-group">
+            <legend>Your event</legend>
 
-        <label>Which package are you interested in?
-          <select name="package" id="packageSelect">
-            <option value="">Not sure yet</option>
-            <option>Taproom Set</option>
-            <option>Full Evening</option>
-            <option>Private Event</option>
-            <option>Something else (talk to Jacob)</option>
-          </select>
-        </label>
+            <div class="bf-field">
+              <label for="bf-event">Type of event</label>
+              <select name="event_type" id="bf-event" required data-error="Choose the type of event.">
+                <option value="">Choose one</option>
+                <option>Brewery / Taproom</option>
+                <option>Restaurant / Bar</option>
+                <option>Golf Course / Country Club</option>
+                <option>Private Party</option>
+                <option>Corporate Event</option>
+                <option>Other</option>
+              </select>
+            </div>
 
-        <label>How many performances are you considering?*
-          <span class="radio-group">
-            <label class="radio-option"><input type="radio" name="performance_count" value="One performance" checked> One performance (added dates are alternatives)</label>
-            <label class="radio-option"><input type="radio" name="performance_count" value="More than one performance"> More than one performance</label>
-          </span>
-        </label>
+            <div class="bf-field">
+              <label for="bf-venue">Venue and city</label>
+              <input type="text" name="venue" id="bf-venue" required data-error="Enter the venue or address, and the city.">
+            </div>
 
-        <label>Preferred date
-          <span class="date-slot">
-            <input type="date" name="preferred_date" id="preferredDateInput">
-          </span>
-          <span class="date-slot date-slot-extra">
-            <input type="date" name="preferred_date_2">
-          </span>
-          <span class="date-slot date-slot-extra">
-            <input type="date" name="preferred_date_3">
-          </span>
-          <button type="button" class="add-date-btn" id="addDateBtn">+ Add another possible date</button>
-        </label>
+            <div class="bf-field">
+              <label for="preferredDateInput">Date <span class="bf-opt">(leave blank if undecided)</span></label>
+              <div class="bf-date"><input type="date" name="preferred_date" id="preferredDateInput"></div>
+              <div class="bf-date" hidden><input type="date" name="preferred_date_2" aria-label="Second possible date"></div>
+              <div class="bf-date" hidden><input type="date" name="preferred_date_3" aria-label="Third possible date"></div>
+              <button type="button" class="bf-link" id="addDateBtn">Add another date</button>
+            </div>
 
-        <label class="checkbox-option" style="margin-bottom:24px;">
-          <input type="checkbox" name="date_undecided" value="yes" id="dateUndecided">
-          My date is not decided yet
-        </label>
+            <div class="bf-field" id="performanceCount" role="radiogroup" aria-labelledby="bf-count-label" hidden>
+              <span class="bf-label" id="bf-count-label">Are you booking one of these dates, or several?</span>
+              <div class="bf-choices">
+                <label><input type="radio" name="performance_count" value="One performance" checked><span>Just one</span></label>
+                <label><input type="radio" name="performance_count" value="More than one performance"><span>Several</span></label>
+              </div>
+            </div>
 
-        <label>Event city, venue, or address*
-          <input type="text" name="venue" required placeholder="Venue name and city">
-        </label>
+            <div class="bf-pair">
+              <div class="bf-field">
+                <label for="startTimeInput">Start time <span class="bf-opt">(optional)</span></label>
+                <input type="time" name="start_time" id="startTimeInput">
+              </div>
+              <div class="bf-field">
+                <label for="endTimeInput">End time <span class="bf-opt">(optional)</span></label>
+                <input type="time" name="end_time" id="endTimeInput">
+              </div>
+            </div>
 
-        <label>Will the performance be indoors or outdoors?*
-          <select name="indoor_outdoor" required>
-            <option value="">Select one</option>
-            <option>Indoors</option>
-            <option>Outdoors</option>
-            <option>Either / flexible space</option>
-            <option>Not sure yet</option>
-          </select>
-        </label>
+            <div class="bf-field">
+              <label for="packageSelect">Package</label>
+              <select name="package" id="packageSelect">
+                <option value="">Not sure yet</option>
+                <option>Taproom Set</option>
+                <option>Full Evening</option>
+                <option>Private Event</option>
+                <option>Something else (talk to Jacob)</option>
+              </select>
+            </div>
+          </fieldset>
 
-        <label>What will the start and end time be?
-          <span class="form-row" style="margin-top:8px;">
-            <span><span style="font-size:0.72rem;color:var(--grey);text-transform:uppercase;letter-spacing:0.06em;">Start time</span><input type="time" name="start_time" id="startTimeInput"></span>
-            <span><span style="font-size:0.72rem;color:var(--grey);text-transform:uppercase;letter-spacing:0.06em;">End time</span><input type="time" name="end_time" id="endTimeInput"></span>
-          </span>
-        </label>
-        <label class="checkbox-option" style="margin-bottom:24px;">
-          <input type="checkbox" name="timing_undecided" value="yes" id="timingUndecided">
-          The timing is not decided yet
-        </label>
+          <fieldset class="bf-group">
+            <legend>How to reach you</legend>
 
-        <div class="form-row">
-          <label>Your Name*
-            <input type="text" name="name" required>
-          </label>
-          <label>Email*
-            <input type="email" name="email" required>
-          </label>
+            <div class="bf-field">
+              <label for="bf-name">Name</label>
+              <input type="text" name="name" id="bf-name" autocomplete="name" required data-error="Enter your name.">
+            </div>
+            <div class="bf-field">
+              <label for="bf-email">Email</label>
+              <input type="email" name="email" id="bf-email" autocomplete="email" required data-error="Enter an email address like name@example.com.">
+            </div>
+            <div class="bf-field">
+              <label for="bf-phone">Phone <span class="bf-opt">(optional)</span></label>
+              <input type="tel" name="phone" id="bf-phone" autocomplete="tel">
+            </div>
+            <div class="bf-field">
+              <label for="bf-message">Anything else? <span class="bf-opt">(optional)</span></label>
+              <textarea name="message" id="bf-message" rows="4" aria-describedby="bf-message-hint"></textarea>
+              <span class="bf-hint" id="bf-message-hint">Budget, set length, or song requests all help.</span>
+            </div>
+          </fieldset>
         </div>
-        <label>Phone
-          <input type="tel" name="phone" placeholder="Optional">
-        </label>
 
-        <label>How did you find Jacob?
-          <select name="referral">
-            <option value="">Optional</option>
-            <option>Facebook</option>
-            <option>Instagram</option>
-            <option>GigSalad</option>
-            <option>Saw him play somewhere</option>
-            <option>Word of mouth</option>
-            <option>Google / search</option>
-            <option>Other</option>
-          </select>
-        </label>
+        <details class="bf-more">
+          <summary>Add setting and style <span class="bf-opt">(optional)</span></summary>
+          <div class="bf-cols">
+            <div class="bf-field" role="group" aria-labelledby="bf-vibe-label">
+              <span class="bf-label" id="bf-vibe-label">Music style, pick any that fit</span>
+              <div class="bf-choices">
+                <label><input type="checkbox" name="vibe" value="Background &amp; Chill"><span>Background &amp; chill</span></label>
+                <label><input type="checkbox" name="vibe" value="Dinner &amp; Patio"><span>Dinner &amp; patio</span></label>
+                <label><input type="checkbox" name="vibe" value="Full Room Energy"><span>Full room energy</span></label>
+                <label><input type="checkbox" name="vibe" value="Bar &amp; Brewery Crowd-Pleaser"><span>Bar &amp; brewery crowd-pleaser</span></label>
+              </div>
+            </div>
+            <div>
+              <div class="bf-field">
+                <label for="bf-setting">Indoors or outdoors</label>
+                <select name="indoor_outdoor" id="bf-setting">
+                  <option value="">Not sure yet</option>
+                  <option>Indoors</option>
+                  <option>Outdoors</option>
+                  <option>Either / flexible space</option>
+                </select>
+              </div>
+              <div class="bf-field">
+                <label for="bf-referral">How did you find Jacob?</label>
+                <select name="referral" id="bf-referral">
+                  <option value="">Choose one</option>
+                  <option>Facebook</option>
+                  <option>Instagram</option>
+                  <option>GigSalad</option>
+                  <option>Saw him play somewhere</option>
+                  <option>Word of mouth</option>
+                  <option>Google / search</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </details>
 
-        <label>Choose the vibe
-          <span style="display:block;font-weight:400;text-transform:none;letter-spacing:normal;font-size:0.85rem;color:var(--grey);margin-top:4px;margin-bottom:4px;">Optional: check all that fit, and Jacob can read the room from there.</span>
-          <span class="vibe-grid">
-            <label class="vibe-option">
-              <input type="checkbox" name="vibe" value="Background & Chill">
-              <span><span class="vibe-name">Background &amp; Chill</span><span class="vibe-desc">Warm, relaxed music for dinner or arrivals.</span></span>
-            </label>
-            <label class="vibe-option">
-              <input type="checkbox" name="vibe" value="Dinner & Patio">
-              <span><span class="vibe-name">Dinner &amp; Patio</span><span class="vibe-desc">Present without taking over the conversation.</span></span>
-            </label>
-            <label class="vibe-option">
-              <input type="checkbox" name="vibe" value="Full Room Energy">
-              <span><span class="vibe-name">Full Room Energy</span><span class="vibe-desc">Upbeat, familiar songs with extra lift.</span></span>
-            </label>
-            <label class="vibe-option">
-              <input type="checkbox" name="vibe" value="Bar & Brewery Crowd-Pleaser">
-              <span><span class="vibe-name">Bar &amp; Brewery Crowd-Pleaser</span><span class="vibe-desc">Sing-along energy, casual and loud.</span></span>
-            </label>
-          </span>
-        </label>
-
-        <label>Anything else Jacob should know?
-          <textarea name="message" rows="4" placeholder="Set length, budget, special requests, or anything else useful. (Optional)"></textarea>
-        </label>
-
-        <button type="submit" class="btn btn-primary">Send My Date Request</button>
-        <p class="form-disclaimer">A request does not reserve a date. Jacob will confirm availability and next steps when he replies.</p>
+        <div class="bf-foot">
+          <button type="submit" class="btn btn-primary" id="bookingSubmit">Send booking request</button>
+          <p>This doesn't reserve the date yet. Jacob will confirm when he replies.</p>
+        </div>
+        <p class="bf-send-error" id="bookingError" role="alert" hidden></p>
       </form>
 
-      <div class="form-success" id="formSuccess" style="display:none;">
-        <h3>Got it!</h3>
-        <p>Thanks! Jacob will review your date and get back to you within 24 hours.</p>
+      <div class="form-success" id="formSuccess" tabindex="-1" style="display:none;">
+        <h3>Request sent</h3>
+        <p>Jacob will check your date and get back to you within 24 hours. Need him sooner? Call or text <a href="tel:+18104230319">(810)&nbsp;423-0319</a>.</p>
       </div>
     </div>
   </section>
@@ -724,43 +640,11 @@
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-7H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.88h-2.34v7A10 10 0 0 0 22 12z"/></svg>
             <span><span class="cl-label">Message</span><span class="cl-val">On Facebook</span></span>
           </a>
+          <a class="cta-link" href="https://www.gigsalad.com/jacob_smith_music_milford/contact" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>
+            <span><span class="cl-label">Quote and book</span><span class="cl-val">On GigSalad</span></span>
+          </a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section class="steps-section">
-    <div class="wrap">
-      <p class="section-label">How It Works</p>
-      <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);color:var(--white);max-width:560px;">From a Text to a Show</h2>
-      <div class="steps-list">
-        <div class="step">
-          <span class="step-num">1</span>
-          <div><h3>Reach Out</h3><p>Call, text, message, or use the form above with your venue, date, and what you're looking for, whether that's background music or a full-room set.</p></div>
-        </div>
-        <div class="step">
-          <span class="step-num">2</span>
-          <div><h3>Jacob Responds</h3><p>He personally checks the date and gets back to you with availability, pricing, and next steps. No booking agent, no runaround.</p></div>
-        </div>
-        <div class="step">
-          <span class="step-num">3</span>
-          <div><h3>Show Up &amp; Play</h3><p>Just Jacob, his guitar, and his own pro sound. No band rider, no setup headaches: he shows up ready to play.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- GIGSALAD -->
-  <section class="gs-section">
-    <div class="wrap">
-      <div class="gs-strip">
-        <div class="gs-logo">JS</div>
-        <div class="gs-strip-text">
-          <h3>Prefer to Book Through GigSalad?</h3>
-          <p>Jacob is listed there too. Request a quote and handle the booking right on GigSalad if that's easier for you.</p>
-        </div>
-        <a href="https://www.gigsalad.com/jacob_smith_music_milford/contact" target="_blank" rel="noopener" class="btn btn-ghost gs-strip-btn">Quote on GigSalad &rarr;</a>
       </div>
     </div>
   </section>
@@ -890,123 +774,167 @@
     });
   });
 
-  // ── Check Your Date - availability calendar ──
+  // ── Booking form: pop-up month calendar on each date field ──
   (function(){
-    var availGrid = document.getElementById('avail-grid');
-    var monthLabel = document.getElementById('avail-month-label');
-    if(!availGrid) return;
-
-    var MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-    var WEEKDAY_LABELS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+    var form = document.getElementById('bookingForm');
+    if(!form) return;
+    var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    var DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
     var today = new Date(); today.setHours(0,0,0,0);
-    var ymd = function(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); };
-    var bookedDates = {};
-    var calYear = today.getFullYear();
-    var calMonth = today.getMonth();
+    var booked = {};
+    var loadFailed = false;
+    var open = null; // { slot, input, btn, focus: Date }
+    var chevron = function(points){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="'+points+'"/></svg>'; };
 
-    function renderMonth(){
-      monthLabel.textContent = MONTH_NAMES[calMonth]+' '+calYear;
-      var startOffset = new Date(calYear, calMonth, 1).getDay();
-      var gridStart = new Date(calYear, calMonth, 1 - startOffset);
-      var html = WEEKDAY_LABELS.map(function(w){ return '<div class="avail-weekday">'+w+'</div>'; }).join('');
+    function ymd(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+    function parse(v){ var p = v.split('-'); return new Date(+p[0], p[1]-1, +p[2]); }
+    function longDate(d){ return DAYS[d.getDay()]+', '+MONTHS[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear(); }
+    function status(d){
+      if(d < today) return 'past';
+      if(booked[ymd(d)]) return 'booked';
+      return [0,5,6].indexOf(d.getDay()) !== -1 ? 'open' : 'request'; // Fri-Sun is Jacob's regular availability
+    }
+    var STATUS_TEXT = { past:'past', booked:'already booked', open:'open', request:'by request' };
 
-      var WEEKEND_DAYS = [0,5,6]; // Sun, Fri, Sat - Jacob's regular availability
+    var cal = document.createElement('div');
+    cal.className = 'cal';
+    cal.id = 'dateCalendar';
+    cal.setAttribute('role','dialog');
+    cal.setAttribute('aria-label','Choose a date');
 
-      for(var i=0;i<42;i++){
-        var cellDate = new Date(gridStart.getFullYear(), gridStart.getMonth(), gridStart.getDate()+i);
-        var dateStr = ymd(cellDate);
-        var inMonth = cellDate.getMonth()===calMonth;
-        var isPast = cellDate < today;
-        var isBooked = !!bookedDates[dateStr];
-        var isWeekend = WEEKEND_DAYS.indexOf(cellDate.getDay())!==-1;
-        var classes = ['avail-day'];
-        var isOpen = inMonth && !isPast && !isBooked;
-        if(!inMonth){ classes.push('pad'); }
-        else if(isPast){ classes.push('past'); }
-        else if(isBooked){ classes.push('booked'); }
-        else if(isWeekend){ classes.push('available'); }
-        else{ classes.push('request'); }
-
-        var dotClass = isBooked ? 'booked' : (isWeekend ? 'avail' : 'request');
-        var dot = (inMonth && !isPast) ? '<span class="dot '+dotClass+'"></span>' : '';
-        var tag = isOpen ? 'button' : 'div';
-        html += '<'+tag+' class="'+classes.join(' ')+'" data-date="'+dateStr+'"'+(tag==='button'?' type="button"':'')+'>'+cellDate.getDate()+dot+'</'+tag+'>';
+    function render(moveFocus){
+      if(!open) return;
+      var y = open.focus.getFullYear(), m = open.focus.getMonth();
+      var offset = new Date(y, m, 1).getDay(), count = new Date(y, m+1, 0).getDate();
+      var atStart = y === today.getFullYear() && m === today.getMonth();
+      var rows = '', cells = '';
+      for(var i=0; i<offset; i++) cells += '<td></td>';
+      for(var n=1; n<=count; n++){
+        var d = new Date(y, m, n), key = ymd(d), st = status(d);
+        cells += '<td><button type="button" class="cal-day '+st+'" data-date="'+key+'" tabindex="'+(n===open.focus.getDate()?0:-1)+'"'
+          + ' aria-label="'+longDate(d)+', '+STATUS_TEXT[st]+'" aria-pressed="'+(open.input.value===key)+'"'
+          + (st==='past'||st==='booked' ? ' aria-disabled="true"' : '')+'>'+n+'</button></td>';
+        if((offset+n)%7===0 || n===count){ rows += '<tr>'+cells+'</tr>'; cells = ''; }
       }
-      availGrid.innerHTML = html;
+      cal.innerHTML = '<div class="cal-head"><button type="button" class="cal-nav" data-step="-1" aria-label="Previous month"'+(atStart?' disabled':'')+'>'+chevron('15 18 9 12 15 6')+'</button>'
+        + '<strong aria-live="polite">'+MONTHS[m]+' '+y+'</strong>'
+        + '<button type="button" class="cal-nav" data-step="1" aria-label="Next month">'+chevron('9 18 15 12 9 6')+'</button></div>'
+        + '<table><thead><tr>'+DAYS.map(function(w){ return '<th scope="col" abbr="'+w+'">'+w.slice(0,3)+'</th>'; }).join('')+'</tr></thead><tbody>'+rows+'</tbody></table>'
+        + '<p class="cal-key"><span><i></i>Open</span><span class="request"><i></i>Weeknight, by request</span>'
+        + (loadFailed ? '<span>Booked dates didn\'t load. Jacob will check yours.</span>' : '<span><s>12</s>Booked</span>')+'</p>'
+        + '<div class="cal-foot"><button type="button" data-clear>Clear date</button><button type="button" data-close>Close</button></div>';
+      if(moveFocus) cal.querySelector('.cal-day[tabindex="0"]').focus({ preventScroll:true });
     }
 
-    function changeMonth(delta){
-      calMonth += delta;
-      if(calMonth<0){ calMonth=11; calYear--; }
-      if(calMonth>11){ calMonth=0; calYear++; }
-      renderMonth();
+    function close(returnFocus){
+      if(!open) return;
+      var btn = open.btn;
+      btn.setAttribute('aria-expanded','false');
+      cal.remove();
+      open = null;
+      if(returnFocus) btn.focus({ preventScroll:true });
+    }
+    function show(slot){
+      close();
+      open = slot;
+      open.focus = slot.input.value ? parse(slot.input.value) : new Date(today);
+      slot.btn.setAttribute('aria-expanded','true');
+      slot.el.appendChild(cal);
+      render(true);
+      cal.scrollIntoView({ block:'nearest' });
+    }
+    function setDate(slot, value){
+      slot.input.value = value;
+      slot.text.textContent = value ? longDate(parse(value)).replace(/^(\w{3})\w*/, '$1') : 'Choose a date';
+      slot.btn.classList.toggle('empty', !value);
+    }
+    function goTo(d, moveFocus){
+      open.focus = d < today ? new Date(today) : d;
+      render(moveFocus);
+    }
+    function stepMonth(step){
+      var f = open.focus, last = new Date(f.getFullYear(), f.getMonth()+step+1, 0).getDate();
+      goTo(new Date(f.getFullYear(), f.getMonth()+step, Math.min(f.getDate(), last)));
     }
 
-    document.getElementById('avail-prev').addEventListener('click', function(){ changeMonth(-1); });
-    document.getElementById('avail-next').addEventListener('click', function(){ changeMonth(1); });
+    // The plain date inputs still hold and send the value; the button and calendar sit on top
+    var slots = Array.prototype.map.call(form.querySelectorAll('.bf-date'), function(el, i){
+      var slot = { el:el, input:el.querySelector('input') };
+      slot.btn = document.createElement('button');
+      slot.btn.type = 'button';
+      slot.btn.id = 'dateButton'+(i+1);
+      slot.btn.className = 'bf-date-btn';
+      slot.btn.setAttribute('aria-haspopup','dialog');
+      slot.btn.setAttribute('aria-expanded','false');
+      slot.btn.innerHTML = '<span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5h18v16H3zM3 10h18M8 2v5M16 2v5"/></svg>';
+      slot.text = slot.btn.querySelector('span');
+      slot.text.id = slot.btn.id+'-text';
+      if(i===0){
+        var label = form.querySelector('label[for="'+slot.input.id+'"]');
+        label.id = 'dateLabel';
+        label.htmlFor = slot.btn.id;
+        slot.btn.setAttribute('aria-labelledby','dateLabel '+slot.text.id);
+      }else{
+        slot.btn.setAttribute('aria-describedby', slot.text.id);
+        slot.btn.setAttribute('aria-label', slot.input.getAttribute('aria-label'));
+      }
+      slot.input.hidden = true;
+      el.appendChild(slot.btn);
+      setDate(slot, slot.input.value);
+      slot.btn.addEventListener('click', function(){ if(open===slot) close(); else show(slot); });
+      return slot;
+    });
 
-    availGrid.addEventListener('click', function(e){
-      var cell = e.target.closest('.avail-day.available, .avail-day.request');
-      if(!cell) return;
-      var input = document.getElementById('preferredDateInput');
-      if(input) input.value = cell.dataset.date;
-      var request = document.getElementById('request');
-      if(request) request.scrollIntoView({ behavior:'smooth', block:'start' });
+    cal.addEventListener('click', function(e){
+      var t = e.target.closest('button');
+      if(!t) return;
+      if(t.dataset.step){
+        stepMonth(+t.dataset.step);
+        var again = cal.querySelector('[data-step="'+t.dataset.step+'"]');
+        (again.disabled ? cal.querySelector('[data-step="1"]') : again).focus({ preventScroll:true });
+      }
+      else if(t.hasAttribute('data-close')) close(true);
+      else if(t.hasAttribute('data-clear')){ setDate(open, ''); close(true); }
+      else if(t.getAttribute('aria-disabled') !== 'true'){ setDate(open, t.dataset.date); close(true); }
+    });
+    cal.addEventListener('keydown', function(e){
+      if(e.key==='Escape'){ e.preventDefault(); close(true); return; }
+      if(!e.target.classList.contains('cal-day')) return;
+      var move = { ArrowLeft:-1, ArrowRight:1, ArrowUp:-7, ArrowDown:7 }[e.key];
+      if(move){
+        e.preventDefault();
+        var f = open.focus;
+        goTo(new Date(f.getFullYear(), f.getMonth(), f.getDate()+move), true);
+      }else if(e.key==='PageUp' || e.key==='PageDown'){
+        e.preventDefault();
+        stepMonth(e.key==='PageUp' ? -1 : 1);
+        cal.querySelector('.cal-day[tabindex="0"]').focus({ preventScroll:true });
+      }
+    });
+    // Tapping or tabbing away closes it. composedPath still works after a re-render replaces the tapped button
+    document.addEventListener('click', function(e){ if(open && e.composedPath().indexOf(open.el)===-1) close(); });
+    document.addEventListener('focusin', function(e){ if(open && !open.el.contains(e.target)) close(); });
+
+    // Extra dates, and the one-or-several question once there are two
+    var addDateBtn = document.getElementById('addDateBtn');
+    addDateBtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var next = slots.filter(function(s){ return s.el.hidden; })[0];
+      if(!next) return;
+      next.el.hidden = false;
+      document.getElementById('performanceCount').hidden = false;
+      addDateBtn.hidden = !slots[slots.length-1].el.hidden;
+      show(next);
     });
 
     fetch('/.netlify/functions/get-shows')
-      .then(function(r){ return r.json(); })
+      .then(function(r){ if(!r.ok) throw new Error('get-shows '+r.status); return r.json(); })
       .then(function(shows){
-        if(!Array.isArray(shows)) shows=[];
-        shows.forEach(function(s){ if(s.date) bookedDates[s.date]=true; });
+        if(!Array.isArray(shows)) throw new Error('get-shows: unexpected reply');
+        shows.forEach(function(s){ if(s.date) booked[s.date] = true; });
       })
-      .catch(function(){})
-      .then(renderMonth);
-  })();
-
-  // ── Booking form: progressive extras ──
-  (function(){
-    var addDateBtn = document.getElementById('addDateBtn');
-    var extraSlots = document.querySelectorAll('.date-slot-extra');
-    var dateUndecided = document.getElementById('dateUndecided');
-    var revealIndex = 0;
-
-    function updateAddDateBtn(){
-      if(!addDateBtn) return;
-      addDateBtn.style.display = (dateUndecided && dateUndecided.checked) || revealIndex >= extraSlots.length ? 'none' : 'block';
-    }
-
-    if(addDateBtn){
-      addDateBtn.addEventListener('click', function(){
-        if(revealIndex < extraSlots.length){
-          extraSlots[revealIndex].style.display = 'flex';
-          revealIndex++;
-          updateAddDateBtn();
-        }
-      });
-    }
-
-    if(dateUndecided){
-      dateUndecided.addEventListener('change', function(){
-        document.querySelectorAll('#bookingForm .date-slot input[type="date"]').forEach(function(inp){
-          inp.disabled = dateUndecided.checked;
-          if(dateUndecided.checked) inp.value = '';
-        });
-        updateAddDateBtn();
-      });
-    }
-
-    var timingUndecided = document.getElementById('timingUndecided');
-    if(timingUndecided){
-      timingUndecided.addEventListener('change', function(){
-        ['startTimeInput','endTimeInput'].forEach(function(id){
-          var inp = document.getElementById(id);
-          if(!inp) return;
-          inp.disabled = timingUndecided.checked;
-          if(timingUndecided.checked) inp.value = '';
-        });
-      });
-    }
+      .catch(function(){ loadFailed = true; })
+      .then(function(){ render(cal.contains(document.activeElement)); });
   })();
 
   // ── Booking request form (Netlify Forms) ──
@@ -1014,8 +942,51 @@
     var form = document.getElementById('bookingForm');
     var success = document.getElementById('formSuccess');
     if(!form) return;
+    var submitBtn = document.getElementById('bookingSubmit');
+    var sendError = document.getElementById('bookingError');
+    var submitLabel = submitBtn.textContent;
+
+    // Show what needs fixing under each field instead of browser pop-ups
+    form.noValidate = true;
+    function checkField(field){
+      var id = field.id+'-error';
+      var note = document.getElementById(id);
+      if(field.value.trim() !== '' && field.validity.valid){
+        if(note) note.remove();
+        field.removeAttribute('aria-invalid');
+        field.removeAttribute('aria-describedby');
+        return true;
+      }
+      if(!note){
+        note = document.createElement('span');
+        note.className = 'bf-error';
+        note.id = id;
+        field.insertAdjacentElement('afterend', note);
+      }
+      note.textContent = field.dataset.error;
+      field.setAttribute('aria-invalid', 'true');
+      field.setAttribute('aria-describedby', id);
+      return false;
+    }
+    var checked = form.querySelectorAll('[required]');
+    checked.forEach(function(field){
+      ['input','change'].forEach(function(type){
+        field.addEventListener(type, function(){ if(field.hasAttribute('aria-invalid')) checkField(field); });
+      });
+    });
+
     form.addEventListener('submit', function(e){
       e.preventDefault();
+      if(submitBtn.disabled) return;
+      sendError.hidden = true;
+      var bad = Array.prototype.filter.call(checked, function(field){ return !checkField(field); });
+      if(bad.length){
+        bad[0].focus({ preventScroll:true });
+        bad[0].scrollIntoView({ block:'center' });
+        return;
+      }
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
       var params = [];
       new FormData(form).forEach(function(value, key){
         params.push(encodeURIComponent(key)+'='+encodeURIComponent(value));
@@ -1024,12 +995,17 @@
         method:'POST',
         headers:{ 'Content-Type':'application/x-www-form-urlencoded' },
         body: params.join('&')
-      }).then(function(){
+      }).then(function(res){
+        if(!res.ok) throw new Error('Form submit failed: ' + res.status);
         form.style.display='none';
         success.style.display='block';
         success.scrollIntoView({ behavior:'smooth', block:'start' });
+        success.focus({ preventScroll:true });
       }).catch(function(){
-        alert("Something went wrong sending that. Call or text Jacob directly instead: (810) 423-0319");
+        submitBtn.disabled = false;
+        submitBtn.textContent = submitLabel;
+        sendError.innerHTML = 'Your request didn\'t send. Try again, or call or text Jacob at <a href="tel:+18104230319">(810) 423-0319</a>.';
+        sendError.hidden = false;
       });
     });
   })();
